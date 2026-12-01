@@ -1,0 +1,6 @@
+{
+  "name": "campfire",
+  "displayName": "Campfire",
+  "version": "1.0.0",
+  "description": "Pull financial statements, ledgers, AR/AP, revenue recognition, and close status, and ask Ember about your books."
+}
