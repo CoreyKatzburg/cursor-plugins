@@ -1,0 +1,6 @@
+{
+  "name": "the-drive-ai",
+  "displayName": "The Drive AI",
+  "version": "1.0.0",
+  "description": "Find, read, and reorganize files across Google Drive, OneDrive, SharePoint, and Dropbox with undoable changesets, and share, request, and sign files in The Drive AI."
+}

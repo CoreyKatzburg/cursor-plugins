@@ -1,0 +1,6 @@
+{
+  "name": "officina",
+  "displayName": "officina.it",
+  "version": "1.0.0",
+  "description": "Read your officina.it workshop data: customers, vehicles, worksheets, quotes, invoices, and the calendar. Read-only."
+}

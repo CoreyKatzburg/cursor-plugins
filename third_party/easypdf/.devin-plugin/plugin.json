@@ -1,0 +1,6 @@
+{
+  "name": "easypdf",
+  "displayName": "easyPDF",
+  "version": "1.0.0",
+  "description": "Edit PDF text with original fonts, compress, merge, split, rotate, protect, watermark, translate, and convert PDFs to Word, Excel, or PowerPoint with easyPDF."
+}

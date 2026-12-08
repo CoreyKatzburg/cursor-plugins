@@ -1,0 +1,6 @@
+{
+  "name": "paperform",
+  "displayName": "Paperform",
+  "version": "1.0.0",
+  "description": "Build and publish forms that take payments and bookings, summarize submissions, build and test Stepper workflows, and send Papersign documents in Paperform."
+}

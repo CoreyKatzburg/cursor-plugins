@@ -1,0 +1,6 @@
+{
+  "name": "webex",
+  "displayName": "Webex",
+  "version": "1.0.0",
+  "description": "Search and manage Webex meetings, summaries, transcripts, messages, files, call insights, and Vidcast videos through Cisco's Webex Suite MCP server."
+}

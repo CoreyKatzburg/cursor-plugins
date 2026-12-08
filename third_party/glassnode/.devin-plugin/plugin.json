@@ -1,0 +1,6 @@
+{
+  "name": "glassnode",
+  "displayName": "Glassnode",
+  "version": "1.0.0",
+  "description": "Look up the crypto assets and metrics Glassnode covers, read metric metadata, and fetch on-chain and market metrics for one or many assets."
+}

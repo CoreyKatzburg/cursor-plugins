@@ -1,0 +1,6 @@
+{
+  "name": "keboola",
+  "displayName": "Keboola",
+  "version": "1.0.0",
+  "description": "Explore and query project data, build and run SQL transformations and flows, debug jobs, and manage Data Streams, data apps, and semantic models in Keboola."
+}

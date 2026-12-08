@@ -1,0 +1,6 @@
+{
+  "name": "vonage",
+  "displayName": "Vonage",
+  "version": "1.0.0",
+  "description": "Search the Vonage developer docs and get API references, SDK details, code samples, tutorials, and troubleshooting help for Vonage APIs."
+}

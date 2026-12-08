@@ -1,0 +1,6 @@
+{
+  "name": "apero",
+  "displayName": "Apero",
+  "version": "1.0.0",
+  "description": "Connect agents to Apero, the restaurant reservation platform built for Québec, through Apero's official MCP server."
+}

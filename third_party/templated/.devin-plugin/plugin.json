@@ -1,0 +1,6 @@
+{
+  "name": "templated",
+  "displayName": "Templated",
+  "version": "1.0.0",
+  "description": "Render images, PDFs, and MP4 videos from Templated templates, and manage templates, folders, uploads, and fonts."
+}

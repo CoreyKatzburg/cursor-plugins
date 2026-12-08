@@ -1,0 +1,6 @@
+{
+  "name": "redirhub",
+  "displayName": "RedirHub",
+  "version": "1.0.0",
+  "description": "Create redirects, branded short links, QR codes, and site migrations, connect domains and check DNS, and read click stats and access logs with RedirHub."
+}

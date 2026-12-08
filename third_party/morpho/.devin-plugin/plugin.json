@@ -1,0 +1,6 @@
+{
+  "name": "morpho",
+  "displayName": "Morpho",
+  "version": "1.0.0",
+  "description": "Read live Morpho vault, market, position, and docs data, and prepare unsigned transactions for your own wallet to sign. Never signs or sends."
+}

@@ -1,0 +1,6 @@
+{
+  "name": "wolfram",
+  "displayName": "Wolfram",
+  "version": "1.0.0",
+  "description": "Get computed answers from Wolfram|Alpha, run Wolfram Language code, and search Wolfram documentation."
+}

@@ -1,0 +1,6 @@
+{
+  "name": "subbly",
+  "displayName": "Subbly",
+  "version": "1.0.0",
+  "description": "Manage products, bundles, subscriptions, customers, orders, invoices, coupons, inventory, and webhooks in your Subbly store."
+}

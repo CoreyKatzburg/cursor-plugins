@@ -1,0 +1,6 @@
+{
+  "name": "phrase",
+  "displayName": "Phrase",
+  "version": "1.0.0",
+  "description": "Read, search, and update Phrase Strings, TMS, Language AI, Quality Evaluator, style guides, and Connectors data, and look up Phrase guides and knowledge base articles in Phrase."
+}

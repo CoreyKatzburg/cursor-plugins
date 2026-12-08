@@ -1,0 +1,6 @@
+{
+  "name": "takeprofit",
+  "displayName": "TakeProfit",
+  "version": "1.0.0",
+  "description": "Write and validate Indie indicator scripts, manage alerts and watchlists, and run strategy backtests on TakeProfit (Charting.com)."
+}

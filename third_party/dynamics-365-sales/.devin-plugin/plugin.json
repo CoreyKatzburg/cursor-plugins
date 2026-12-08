@@ -1,0 +1,6 @@
+{
+  "name": "dynamics-365-sales",
+  "displayName": "Microsoft Dynamics 365 Sales",
+  "version": "1.0.0",
+  "description": "Work with accounts, contacts, leads, opportunities, cases, and activities in Dynamics 365 Sales."
+}

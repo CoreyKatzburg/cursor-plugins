@@ -1,0 +1,6 @@
+{
+  "name": "plivo",
+  "displayName": "Plivo",
+  "version": "1.0.0",
+  "description": "Send SMS, make calls, buy and manage phone numbers, diagnose failed calls and messages, and call any Plivo API operation with Plivo."
+}

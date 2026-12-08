@@ -1,0 +1,6 @@
+{
+  "name": "contextqa",
+  "displayName": "ContextQA",
+  "version": "1.0.0",
+  "description": "Write, generate, and run browser, mobile, and API tests, investigate failures, analyze pull request impact, and reproduce bugs with ContextQA."
+}

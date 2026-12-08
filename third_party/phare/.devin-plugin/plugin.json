@@ -1,0 +1,6 @@
+{
+  "name": "phare",
+  "displayName": "Phare",
+  "version": "1.0.0",
+  "description": "Check and manage uptime monitors, heartbeats, incidents, maintenance windows, status pages, and alert rules in Phare."
+}

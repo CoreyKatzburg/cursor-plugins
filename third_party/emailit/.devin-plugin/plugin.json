@@ -1,0 +1,6 @@
+{
+  "name": "emailit",
+  "displayName": "Emailit",
+  "version": "1.0.0",
+  "description": "Send transactional email, verify domains and DMARC, manage contacts, audiences, and segments, and run campaigns, automations, forms, and webhooks in Emailit."
+}

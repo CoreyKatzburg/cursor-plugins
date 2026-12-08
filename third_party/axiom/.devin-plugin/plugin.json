@@ -1,0 +1,6 @@
+{
+  "name": "axiom",
+  "displayName": "Axiom",
+  "version": "1.0.0",
+  "description": "Query logs, traces, and metrics, explore service maps, and create and manage dashboards, monitors, and notifiers in Axiom."
+}

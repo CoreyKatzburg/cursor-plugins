@@ -1,0 +1,6 @@
+{
+  "name": "facturadirecta",
+  "displayName": "FacturaDirecta",
+  "version": "1.0.0",
+  "description": "Find invoices and expenses, create draft invoices and estimates, record payments, reconcile bank transactions, and read payroll, tax forms, and reports in FacturaDirecta."
+}

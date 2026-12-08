@@ -1,0 +1,6 @@
+{
+  "name": "deliverect",
+  "displayName": "Deliverect",
+  "version": "1.0.0",
+  "description": "Read orders, sales and billing reports, stores and opening hours, menus and schedules, and operational issues such as paused channels and failed orders in Deliverect."
+}

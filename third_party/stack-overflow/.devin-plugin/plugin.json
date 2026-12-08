@@ -1,0 +1,6 @@
+{
+  "name": "stack-overflow",
+  "displayName": "Stack Overflow",
+  "version": "1.0.0",
+  "description": "Search your company's Stack Overflow Internal knowledge base and read the full answers, with links back to each source."
+}

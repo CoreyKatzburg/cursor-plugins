@@ -1,0 +1,6 @@
+{
+  "name": "quantum-metric",
+  "displayName": "Quantum Metric",
+  "version": "1.0.0",
+  "description": "Run analytics queries, funnels, and dashboard cards, analyze drop-off, and summarize sessions and replays in Quantum Metric."
+}

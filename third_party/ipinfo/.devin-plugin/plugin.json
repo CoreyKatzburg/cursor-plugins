@@ -1,0 +1,6 @@
+{
+  "name": "ipinfo",
+  "displayName": "IPinfo",
+  "version": "1.0.0",
+  "description": "Look up IP address data, geolocation, and network ownership, detect VPNs, proxies, Tor, and residential proxies, and check your quota with IPinfo."
+}

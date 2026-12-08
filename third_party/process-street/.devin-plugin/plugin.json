@@ -1,0 +1,6 @@
+{
+  "name": "process-street",
+  "displayName": "Process Street",
+  "version": "1.0.0",
+  "description": "Start and manage workflow runs, assign and update tasks, fill in form fields, record approvals, and edit data set records in Process Street."
+}

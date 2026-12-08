@@ -1,0 +1,6 @@
+{
+  "name": "shipbook",
+  "displayName": "Shipbook",
+  "version": "1.0.0",
+  "description": "Search app logs, read Loglytics classified errors and fired alerts, and check daily stats and release health in Shipbook."
+}

@@ -1,0 +1,6 @@
+{
+  "name": "zendesk",
+  "displayName": "Zendesk",
+  "version": "1.0.0",
+  "description": "Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions."
+}

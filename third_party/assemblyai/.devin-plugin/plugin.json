@@ -1,0 +1,6 @@
+{
+  "name": "assemblyai",
+  "displayName": "AssemblyAI",
+  "version": "1.0.0",
+  "description": "Transcribe audio and video, label speakers, translate and summarize transcripts, pull out action items, and redact PII with AssemblyAI."
+}

@@ -1,0 +1,6 @@
+{
+  "name": "binance",
+  "displayName": "Binance",
+  "version": "1.0.0",
+  "description": "Read live Binance market data with no sign-in, including USDⓈ-M futures prices, price tickers, order books, candlesticks, and funding rates."
+}

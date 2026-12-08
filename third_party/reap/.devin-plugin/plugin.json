@@ -1,0 +1,6 @@
+{
+  "name": "reap",
+  "displayName": "reap",
+  "version": "1.0.0",
+  "description": "Turn long videos into short clips with captions, reframing, and dubbing, then schedule or publish them with reap."
+}

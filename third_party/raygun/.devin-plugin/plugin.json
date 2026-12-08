@@ -1,0 +1,6 @@
+{
+  "name": "raygun",
+  "displayName": "Raygun",
+  "version": "1.0.0",
+  "description": "Investigate errors, traces, and slow pages in Raygun, tie them to deployments, and look at customer sessions."
+}

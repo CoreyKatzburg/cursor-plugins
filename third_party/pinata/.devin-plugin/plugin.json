@@ -1,0 +1,6 @@
+{
+  "name": "pinata",
+  "displayName": "Pinata",
+  "version": "1.0.0",
+  "description": "Upload files to public or private IPFS, organize them into groups, create gateway links, pin by CID, and vectorize files with Pinata."
+}

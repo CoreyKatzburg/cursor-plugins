@@ -1,0 +1,6 @@
+{
+  "name": "mailslurp",
+  "displayName": "MailSlurp",
+  "version": "1.0.0",
+  "description": "Render emails on real clients, run inbox placement tests, manage sending connections and sender warmup, and look up API references with MailSlurp."
+}

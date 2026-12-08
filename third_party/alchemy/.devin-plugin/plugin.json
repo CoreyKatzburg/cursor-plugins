@@ -1,0 +1,6 @@
+{
+  "name": "alchemy",
+  "displayName": "Alchemy",
+  "version": "1.0.0",
+  "description": "Read balances, prices, NFTs, transfers, and other on-chain data across 100+ chains, simulate and trace transactions, and manage apps and gas policies with Alchemy."
+}
